@@ -1,0 +1,17 @@
+Boletin
+Cartel
+Cuaderno
+Folleto
+Gaceta
+Hola Mundo
+Libro
+Libro175
+Libro200
+Libro250
+LibroA
+Revista
+Tipo 1
+Tipo 2
+Tipo 3
+Tipo 4
+Volante

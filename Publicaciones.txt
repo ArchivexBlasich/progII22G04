@@ -1,0 +1,2 @@
+Redes,2021-12-05,redes.txt,Redes computacionales,6,GrupoA,COLABORADOR,Libro,Ingles,Congreso,redes
+Titulo1,2023-08-06,profesores.txt,Resumen 1,6,GrupoA,COLABORADOR,Folleto,Ingles,Facultad,Git-Java 15-redes
